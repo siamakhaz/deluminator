@@ -32,7 +32,7 @@ Setting up OpenCode agents manually means juggling model names, cost tiers, perm
 ### Linux / macOS / WSL
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/siamak-zanjani/deluminator/main/deluminator.sh -o deluminator.sh
+curl -fsSL https://raw.githubusercontent.com/siamakhaz/deluminator/main/deluminator.sh -o deluminator.sh
 chmod +x deluminator.sh
 ./deluminator.sh
 ```
@@ -40,14 +40,14 @@ chmod +x deluminator.sh
 ### Windows (PowerShell)
 
 ```powershell
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/siamak-zanjani/deluminator/main/deluminator.ps1" -OutFile deluminator.ps1
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/siamakhaz/deluminator/main/deluminator.ps1" -OutFile deluminator.ps1
 .\deluminator.ps1
 ```
 
 Or clone the repo:
 
 ```bash
-git clone https://github.com/siamak-zanjani/deluminator.git
+git clone https://github.com/siamakhaz/deluminator.git
 cd deluminator
 # Linux/macOS:
 ./deluminator.sh
@@ -256,7 +256,7 @@ If AI generation fails entirely (no internet, model unavailable, malformed respo
 
 - **[OpenCode](https://opencode.ai)** -- The AI coding assistant Deluminator configures
 - **[OpenCode Docs: Agents](https://opencode.ai/docs/agents/)** -- Official agent configuration reference
-- **[Opencode-Multi-Agent](https://github.com/siamak-zanjani/Opencode-Multi-Agent)** -- Pre-built static agent configurations (GitHub Copilot & multi-provider)
+- **[Opencode-Multi-Agent](https://github.com/siamakhaz/Opencode-Multi-Agent)** -- Pre-built static agent configurations (GitHub Copilot & multi-provider)
 
 ---
 
